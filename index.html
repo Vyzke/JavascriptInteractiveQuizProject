@@ -1,3 +1,4 @@
+<!-- Author: Darren Nathanael -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -45,6 +46,11 @@
     </section>
 
     <section id="questionScreen" class="hidden">
+      <div id="scoreboard">
+        <div class="score red">Team Red: <span id="redScore">0</span></div>
+        <div class="score blue">Team Blue: <span id="blueScore">0</span></div>
+        <p id="turnLabel"></p>
+      </div>
       <p id="questionNumber"></p>
       <h2 id="questionText"></h2>
       <div id="answers"></div>
@@ -55,8 +61,24 @@
     </section>
 
     <section id="endScreen" class="hidden">
-      <h2>Quiz over!</h2>
+      <h2 id="winnerText"></h2>
+
+      <h3>This game</h3>
+      <table>
+        <thead>
+          <tr><th>Team</th><th>Players</th><th>Correct</th><th>Points</th></tr>
+        </thead>
+        <tbody id="resultBody"></tbody>
+      </table>
+
+      <p id="winRecord"></p>
+
+      <button type="button" id="playAgainButton">Play again</button>
     </section>
   </main>
+
+  <footer>
+    <p id="quoteText">Motivational quote goes here</p>
+  </footer>
 </body>
 </html>

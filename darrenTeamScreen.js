@@ -1,3 +1,4 @@
+// Author: Darren Nathanael
 const teamScreen = document.querySelector('#teamScreen');
 const redList = document.querySelector('#redList');
 const blueList = document.querySelector('#blueList');

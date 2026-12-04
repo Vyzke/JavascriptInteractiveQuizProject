@@ -1,152 +1,153 @@
+// Authors: Jeffery (question topics), Darren Nathanael (multiple-choice format and extra questions)
 export const questions = [
   {
-    question: 'Placeholder 1',
-    choices: ['Placeholder 1A', 'Placeholder 1B', 'Placeholder 1C', 'Placeholder 1D'],
-    answer: 'Placeholder 1A'
+    question: "Which keyword declares a variable that can't be reassigned?",
+    choices: ['let', 'var', 'const', 'static'],
+    answer: 'const'
   },
   {
-    question: 'Placeholder 2',
-    choices: ['Placeholder 2A', 'Placeholder 2B', 'Placeholder 2C', 'Placeholder 2D'],
-    answer: 'Placeholder 2A'
+    question: 'Which keyword declares a block-scoped variable that can be reassigned?',
+    choices: ['const', 'let', 'var', 'function'],
+    answer: 'let'
   },
   {
-    question: 'Placeholder 3',
-    choices: ['Placeholder 3A', 'Placeholder 3B', 'Placeholder 3C', 'Placeholder 3D'],
-    answer: 'Placeholder 3A'
+    question: 'What does null mean?',
+    choices: ['An error', 'A variable that was never declared', 'The number 0', 'An intentionally empty value'],
+    answer: 'An intentionally empty value'
   },
   {
-    question: 'Placeholder 4',
-    choices: ['Placeholder 4A', 'Placeholder 4B', 'Placeholder 4C', 'Placeholder 4D'],
-    answer: 'Placeholder 4A'
+    question: 'Which of these runs as a microtask?',
+    choices: ['A setTimeout callback', 'A Promise .then() callback', 'A click event', 'Loading the page'],
+    answer: 'A Promise .then() callback'
   },
   {
-    question: 'Placeholder 5',
-    choices: ['Placeholder 5A', 'Placeholder 5B', 'Placeholder 5C', 'Placeholder 5D'],
-    answer: 'Placeholder 5A'
+    question: 'Which keyword is the old, function-scoped way to declare variables?',
+    choices: ['var', 'let', 'const', 'new'],
+    answer: 'var'
   },
   {
-    question: 'Placeholder 6',
-    choices: ['Placeholder 6A', 'Placeholder 6B', 'Placeholder 6C', 'Placeholder 6D'],
-    answer: 'Placeholder 6A'
+    question: 'What is an array?',
+    choices: ['A single text value', 'A true or false value', 'An ordered list of values', 'A type of loop'],
+    answer: 'An ordered list of values'
   },
   {
-    question: 'Placeholder 7',
-    choices: ['Placeholder 7A', 'Placeholder 7B', 'Placeholder 7C', 'Placeholder 7D'],
-    answer: 'Placeholder 7A'
+    question: 'What is a function?',
+    choices: ['A reusable block of code that runs when called', "A variable that can't change", 'A list of values', 'An HTML element'],
+    answer: 'A reusable block of code that runs when called'
   },
   {
-    question: 'Placeholder 8',
-    choices: ['Placeholder 8A', 'Placeholder 8B', 'Placeholder 8C', 'Placeholder 8D'],
-    answer: 'Placeholder 8A'
+    question: 'What is a closure?',
+    choices: ['A loop that never ends', 'A function that remembers variables from where it was created', 'A way to close the browser tab', 'A type of array'],
+    answer: 'A function that remembers variables from where it was created'
   },
   {
-    question: 'Placeholder 9',
-    choices: ['Placeholder 9A', 'Placeholder 9B', 'Placeholder 9C', 'Placeholder 9D'],
-    answer: 'Placeholder 9A'
+    question: "Inside an object's method, what does this refer to?",
+    choices: ['The whole web page', 'The last variable made', "The function's name", 'The object the method belongs to'],
+    answer: 'The object the method belongs to'
   },
   {
-    question: 'Placeholder 10',
-    choices: ['Placeholder 10A', 'Placeholder 10B', 'Placeholder 10C', 'Placeholder 10D'],
-    answer: 'Placeholder 10A'
+    question: "What are the three parts inside a for loop's brackets?",
+    choices: ['Start, condition, update', 'Name, value, type', 'If, else, return', 'Open, run, close'],
+    answer: 'Start, condition, update'
   },
   {
-    question: 'Placeholder 11',
-    choices: ['Placeholder 11A', 'Placeholder 11B', 'Placeholder 11C', 'Placeholder 11D'],
-    answer: 'Placeholder 11A'
+    question: 'When does a while loop stop?',
+    choices: ['After 10 runs', 'When its condition becomes false', 'When the page reloads', 'Never'],
+    answer: 'When its condition becomes false'
   },
   {
-    question: 'Placeholder 12',
-    choices: ['Placeholder 12A', 'Placeholder 12B', 'Placeholder 12C', 'Placeholder 12D'],
-    answer: 'Placeholder 12A'
+    question: 'When is a while loop usually better than a for loop?',
+    choices: ['When looping through an array', 'When counting from 1 to 10', "When you don't know how many times it will repeat", 'Never'],
+    answer: "When you don't know how many times it will repeat"
   },
   {
-    question: 'Placeholder 13',
-    choices: ['Placeholder 13A', 'Placeholder 13B', 'Placeholder 13C', 'Placeholder 13D'],
-    answer: 'Placeholder 13A'
+    question: 'What is the value of a variable declared with let but not given a value?',
+    choices: ['null', '0', '""', 'undefined'],
+    answer: 'undefined'
   },
   {
-    question: 'Placeholder 14',
-    choices: ['Placeholder 14A', 'Placeholder 14B', 'Placeholder 14C', 'Placeholder 14D'],
-    answer: 'Placeholder 14A'
+    question: 'Which of these is a boolean?',
+    choices: ['"true"', 'true', '"false"', '1'],
+    answer: 'true'
   },
   {
-    question: 'Placeholder 15',
-    choices: ['Placeholder 15A', 'Placeholder 15B', 'Placeholder 15C', 'Placeholder 15D'],
-    answer: 'Placeholder 15A'
+    question: 'What does === check?',
+    choices: ['Only the value', 'Value and type', 'Only the type', 'If a variable exists'],
+    answer: 'Value and type'
   },
   {
-    question: 'Placeholder 16',
-    choices: ['Placeholder 16A', 'Placeholder 16B', 'Placeholder 16C', 'Placeholder 16D'],
-    answer: 'Placeholder 16A'
+    question: 'What does typeof "hello" return?',
+    choices: ['"text"', '"word"', '"string"', '"char"'],
+    answer: '"string"'
   },
   {
-    question: 'Placeholder 17',
-    choices: ['Placeholder 17A', 'Placeholder 17B', 'Placeholder 17C', 'Placeholder 17D'],
-    answer: 'Placeholder 17A'
+    question: 'What does push() do to an array?',
+    choices: ['Adds an item to the end', 'Removes the last item', 'Sorts it', 'Empties it'],
+    answer: 'Adds an item to the end'
   },
   {
-    question: 'Placeholder 18',
-    choices: ['Placeholder 18A', 'Placeholder 18B', 'Placeholder 18C', 'Placeholder 18D'],
-    answer: 'Placeholder 18A'
+    question: 'What does pop() do to an array?',
+    choices: ['Adds an item to the start', 'Removes the last item', 'Removes the first item', 'Reverses it'],
+    answer: 'Removes the last item'
   },
   {
-    question: 'Placeholder 19',
-    choices: ['Placeholder 19A', 'Placeholder 19B', 'Placeholder 19C', 'Placeholder 19D'],
-    answer: 'Placeholder 19A'
+    question: 'What does map() return?',
+    choices: ['The first matching item', 'Nothing', 'A single number', 'A new array with every item changed'],
+    answer: 'A new array with every item changed'
   },
   {
-    question: 'Placeholder 20',
-    choices: ['Placeholder 20A', 'Placeholder 20B', 'Placeholder 20C', 'Placeholder 20D'],
-    answer: 'Placeholder 20A'
+    question: 'What does filter() do?',
+    choices: ['Keeps only the items that pass a test', 'Sorts the array', 'Changes every item', 'Adds an item'],
+    answer: 'Keeps only the items that pass a test'
   },
   {
-    question: 'Placeholder 21',
-    choices: ['Placeholder 21A', 'Placeholder 21B', 'Placeholder 21C', 'Placeholder 21D'],
-    answer: 'Placeholder 21A'
+    question: 'What does reduce() do?',
+    choices: ['Removes duplicates', 'Makes the array shorter by 1', 'Combines all items into one value', 'Deletes the array'],
+    answer: 'Combines all items into one value'
   },
   {
-    question: 'Placeholder 22',
-    choices: ['Placeholder 22A', 'Placeholder 22B', 'Placeholder 22C', 'Placeholder 22D'],
-    answer: 'Placeholder 22A'
+    question: 'Which quotes are used for template literals?',
+    choices: ["'Single quotes'", '"Double quotes"', '`Backticks`', '(Brackets)'],
+    answer: '`Backticks`'
   },
   {
-    question: 'Placeholder 23',
-    choices: ['Placeholder 23A', 'Placeholder 23B', 'Placeholder 23C', 'Placeholder 23D'],
-    answer: 'Placeholder 23A'
+    question: 'What does [...myArray] create?',
+    choices: ['An error', 'A copy of the array', 'An empty array', 'A string'],
+    answer: 'A copy of the array'
   },
   {
-    question: 'Placeholder 24',
-    choices: ['Placeholder 24A', 'Placeholder 24B', 'Placeholder 24C', 'Placeholder 24D'],
-    answer: 'Placeholder 24A'
+    question: 'What does JSON.parse() do?',
+    choices: ['Turns an object into JSON text', 'Deletes a JSON file', 'Turns JSON text into an object', 'Sends data to a server'],
+    answer: 'Turns JSON text into an object'
   },
   {
-    question: 'Placeholder 25',
-    choices: ['Placeholder 25A', 'Placeholder 25B', 'Placeholder 25C', 'Placeholder 25D'],
-    answer: 'Placeholder 25A'
+    question: 'Which method creates a new HTML element?',
+    choices: ['document.makeElement', 'document.newElement', 'document.addElement', 'document.createElement'],
+    answer: 'document.createElement'
   },
   {
-    question: 'Placeholder 26',
-    choices: ['Placeholder 26A', 'Placeholder 26B', 'Placeholder 26C', 'Placeholder 26D'],
-    answer: 'Placeholder 26A'
+    question: 'What does addEventListener do?',
+    choices: ['Runs a function when an event happens', 'Deletes an element', 'Changes the page title', 'Loads a new page'],
+    answer: 'Runs a function when an event happens'
   },
   {
-    question: 'Placeholder 27',
-    choices: ['Placeholder 27A', 'Placeholder 27B', 'Placeholder 27C', 'Placeholder 27D'],
-    answer: 'Placeholder 27A'
+    question: 'On a form submit, what does event.preventDefault() stop?',
+    choices: ['The page from reloading', 'The user from typing', 'The button from showing', 'JavaScript from running'],
+    answer: 'The page from reloading'
   },
   {
-    question: 'Placeholder 28',
-    choices: ['Placeholder 28A', 'Placeholder 28B', 'Placeholder 28C', 'Placeholder 28D'],
-    answer: 'Placeholder 28A'
+    question: 'What are the three states of a Promise?',
+    choices: ['Start, middle, end', 'Pending, fulfilled, rejected', 'True, false, null', 'Open, closed, waiting'],
+    answer: 'Pending, fulfilled, rejected'
   },
   {
-    question: 'Placeholder 29',
-    choices: ['Placeholder 29A', 'Placeholder 29B', 'Placeholder 29C', 'Placeholder 29D'],
-    answer: 'Placeholder 29A'
+    question: 'What does fetch() return?',
+    choices: ['A string', 'An array', 'A Promise', 'Nothing'],
+    answer: 'A Promise'
   },
   {
-    question: 'Placeholder 30',
-    choices: ['Placeholder 30A', 'Placeholder 30B', 'Placeholder 30C', 'Placeholder 30D'],
-    answer: 'Placeholder 30A'
+    question: 'Which keyword makes a class inherit from another class?',
+    choices: ['inherits', 'implements', 'super', 'extends'],
+    answer: 'extends'
   }
 ];

@@ -1,3 +1,4 @@
+/* Author: Darren Nathanael */
 body {
   margin: 0;
   font-family: Arial, Helvetica, sans-serif;
@@ -122,6 +123,10 @@ button:hover {
   margin: 8px 0;
 }
 
+#teamScreen {
+  overflow: hidden;
+}
+
 #countdown {
   margin: 0 0 20px 0;
   font-size: 32px;
@@ -150,12 +155,81 @@ button:hover {
 }
 
 #endScreen {
-  padding-top: 120px;
   text-align: center;
 }
 
-#endScreen h2 {
-  font-size: 64px;
+#winnerText {
+  margin: 0 0 20px 0;
+  padding: 20px;
+  font-size: 48px;
+  background-color: #555577;
+  border-radius: 10px;
+}
+
+#winnerText.red, #turnLabel.red, .score.red {
+  background-color: #c0392b;
+}
+
+#winnerText.blue, #turnLabel.blue, .score.blue {
+  background-color: #2980b9;
+}
+
+table {
+  width: 100%;
+  margin-bottom: 20px;
+  border-collapse: collapse;
+  background-color: #2c2c44;
+}
+
+th, td {
+  padding: 10px;
+  border: 1px solid #555577;
+}
+
+th {
+  background-color: #3d3d5c;
+}
+
+#winRecord {
+  font-size: 20px;
+}
+
+#playAgainButton {
+  padding: 12px 30px;
+  font-size: 20px;
+  background-image: linear-gradient(to right, #c0392b, #2980b9);
+}
+
+#scoreboard {
+  margin-bottom: 15px;
+  overflow: hidden;
+}
+
+.score {
+  width: 25%;
+  padding: 10px;
+  box-sizing: border-box;
+  font-size: 20px;
+  font-weight: bold;
+  border-radius: 8px;
+}
+
+.score.red {
+  float: left;
+}
+
+.score.blue {
+  float: right;
+}
+
+#turnLabel {
+  width: 40%;
+  margin: 0 auto;
+  padding: 10px;
+  box-sizing: border-box;
+  font-size: 20px;
+  font-weight: bold;
+  border-radius: 8px;
 }
 
 #questionText {
@@ -208,7 +282,7 @@ button:hover {
   min-height: 24px;
   font-size: 22px;
   font-weight: bold;
-  color: #ff7675;
+  color: #ffffff;
 }
 
 #timerTrack {
@@ -228,4 +302,37 @@ button:hover {
   font-weight: bold;
   background-color: #8e44ad;
   border-radius: 15px;
+}
+
+.answer.correct {
+  opacity: 1;
+  border: 5px solid #ffffff;
+}
+
+.answer.wrong {
+  text-decoration: line-through;
+}
+
+#readCountdown {
+  height: 270px;
+  margin: 0;
+  font-size: 120px;
+  font-weight: bold;
+  line-height: 270px;
+}
+
+footer {
+  clear: both;
+  width: 80%;
+  margin: 30px auto;
+  padding: 15px;
+  box-sizing: border-box;
+  text-align: center;
+  font-style: italic;
+  color: #cccccc;
+  border-top: 2px solid #555577;
+}
+
+#quoteText {
+  margin: 0;
 }

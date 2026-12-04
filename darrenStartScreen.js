@@ -1,3 +1,4 @@
+// Author: Darren Nathanael
 const nameForm = document.querySelector('#nameForm');
 const nameInput = document.querySelector('#nameInput');
 const message = document.querySelector('#message');
