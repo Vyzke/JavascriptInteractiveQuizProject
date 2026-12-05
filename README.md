@@ -11,7 +11,7 @@ The game uses JavaScript modules, so it has to be opened with Live Server. Doubl
 
 ## API
 
-To be added by Mark with the API integration. The motivational quotes go in the `#quoteText` paragraph in the footer of `index.html`.
+The API used by our program is Quoterism, it allows us to get a multitude of random motivational quotes.
 
 ## Scoring
 
@@ -25,6 +25,7 @@ To be added by Mark with the API integration. The motivational quotes go in the 
 |---|---|---|
 | `index.html`, `style.css` | Darren | Page layout and visuals |
 | `main.js` | Darren | Connects all the modules |
+| `markApi.js` | Mark | Gets the motivational quote from API |
 | `markGroupDivision.js` | Mark | Splits the players into two random teams |
 | `darrenStartScreen.js` | Darren | Name entry and Start button |
 | `darrenTeamScreen.js` | Darren | Team display and countdown |
